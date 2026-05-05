@@ -27,8 +27,9 @@ export default function Navbar() {
   return (
     <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'py-4 glass border-b' : 'py-6 bg-transparent'}`}>
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-        <a href="#" className="text-2xl font-bold font-outfit text-primary-600">
-          Vince<span className="text-slate-900 dark:text-white">Portfolio</span>
+        <a href="#" className="flex items-center gap-2 text-2xl font-bold font-outfit text-primary-600">
+          <img src="/logo.png" alt="Vince Logo" className="w-8 h-8 object-contain" />
+          <span>Vince<span className="text-slate-900 dark:text-white">Portfolio</span></span>
         </a>
 
         {/* Desktop Nav */}
