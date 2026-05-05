@@ -11,8 +11,8 @@ const projects = [
     solution: 'Continuous sensor tracking with automated real-time alerts.',
     purpose: 'Reduce fish mortality through optimal water quality management.',
     tech: ['React', 'PHP', 'IoT', 'MySQL'],
-    image: '/assets/aquacare_project_1777883526525.png',
-    live: '#',
+    image: '/assets/fish-cage.jpg',
+    live: 'https://aquacare.space/',
     github: '#'
   },
   {
@@ -22,7 +22,7 @@ const projects = [
     solution: 'Interactive choice-based stories integrated with mapping technology.',
     purpose: 'Enhance literacy through immersive digital adventure.',
     tech: ['React', 'Framer Motion', 'Mapping', 'Node.js'],
-    image: '/assets/kwentong_interaktibo_project_1777894976352.png',
+    image: '/assets/kwentong-interaktibo.png',
     live: '#',
     github: '#'
   },
@@ -33,7 +33,7 @@ const projects = [
     solution: 'High-accuracy biometric identification and real-time logging.',
     purpose: 'Streamline administrative workflows and ensure record integrity.',
     tech: ['Python', 'AI', 'OpenCV', 'React'],
-    image: '/assets/face_recognition_project_1777883765133.png',
+    image: '/assets/face-reco.jpg',
     live: '#',
     github: '#'
   },
@@ -44,7 +44,7 @@ const projects = [
     solution: 'Synchronized patient histories and doctor schedules in one portal.',
     purpose: 'Improve hospital efficiency and patient care quality.',
     tech: ['PHP', 'Laravel', 'MySQL', 'Bootstrap'],
-    image: '/assets/hospital_management_project_1777883788493.png',
+    image: '/assets/hospital-system.jpg',
     live: '#',
     github: '#'
   },
@@ -55,7 +55,7 @@ const projects = [
     solution: 'Integrated POS with automated real-time inventory tracking.',
     purpose: 'Optimize inventory and provide actionable sales insights.',
     tech: ['React', 'Node.js', 'Firebase', 'Tailwind'],
-    image: '/assets/coffee_shop_project_1777883994032.png',
+    image: '/assets/coffee-shop.jpg',
     live: '#',
     github: '#'
   }
@@ -88,13 +88,13 @@ export default function Projects() {
               className="group relative glass-card rounded-3xl overflow-hidden cursor-pointer h-full"
             >
               <div className="aspect-video overflow-hidden">
-                <img 
-                  src={project.image} 
-                  alt={project.title} 
+                <img
+                  src={project.image}
+                  alt={project.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
               </div>
-              
+
               <div className="p-8">
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.tech.map((t) => (
@@ -107,7 +107,7 @@ export default function Projects() {
                 <p className="text-muted mb-6">
                   {project.description}
                 </p>
-                
+
                 <div className="flex items-center gap-2 text-sm font-bold text-primary-600">
                   View Details <ExternalLink size={14} />
                 </div>
@@ -127,14 +127,14 @@ export default function Projects() {
               onClick={() => setSelectedProject(null)}
               className="absolute inset-0 bg-slate-900/80 backdrop-blur-sm"
             />
-            
+
             <motion.div
               initial={{ opacity: 0, scale: 0.9, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.9, y: 20 }}
               className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-white dark:bg-slate-900 rounded-3xl shadow-2xl"
             >
-              <button 
+              <button
                 onClick={() => setSelectedProject(null)}
                 className="absolute top-6 right-6 p-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-primary-500 transition-colors z-10"
               >
@@ -143,9 +143,9 @@ export default function Projects() {
 
               <div className="grid md:grid-cols-2 gap-0">
                 <div className="h-64 md:h-auto">
-                  <img 
-                    src={selectedProject.image} 
-                    alt={selectedProject.title} 
+                  <img
+                    src={selectedProject.image}
+                    alt={selectedProject.title}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -157,9 +157,9 @@ export default function Projects() {
                       </span>
                     ))}
                   </div>
-                  
+
                   <h3 className="text-3xl font-bold mb-8 dark:text-white">{selectedProject.title}</h3>
-                  
+
                   <div className="space-y-8">
                     <div className="flex gap-4">
                       <div className="w-10 h-10 rounded-xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 shrink-0">
