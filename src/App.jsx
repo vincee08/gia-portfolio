@@ -44,8 +44,8 @@ function App() {
       />
 
       {/* Global Background Decoration */}
-      <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-slate-50 dark:bg-slate-950">
-        <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_50%,rgba(14,165,233,0.05),transparent_50%)]" />
+      <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-[#fffdf4] dark:bg-darkteal-750">
+        <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_50%,rgba(157,160,215,0.06),transparent_50%)]" />
         
         {/* Interactive Spotlight */}
         <motion.div 
@@ -69,7 +69,7 @@ function App() {
             repeat: Infinity,
             ease: "easeInOut"
           }}
-          className="absolute -top-24 -left-24 w-1/2 h-1/2 bg-primary-500/10 rounded-full blur-[120px]" 
+          className="absolute -top-24 -left-24 w-1/2 h-1/2 bg-pinky-500/10 rounded-full blur-[120px]" 
         />
         <motion.div 
           animate={{
@@ -82,7 +82,7 @@ function App() {
             repeat: Infinity,
             ease: "easeInOut"
           }}
-          className="absolute -bottom-24 -right-24 w-1/2 h-1/2 bg-purple-500/10 rounded-full blur-[120px]" 
+          className="absolute -bottom-24 -right-24 w-1/2 h-1/2 bg-tealblue-500/10 rounded-full blur-[120px]" 
         />
         <motion.div 
           animate={{
@@ -94,7 +94,7 @@ function App() {
             repeat: Infinity,
             ease: "easeInOut"
           }}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1/3 h-1/3 bg-pink-500/5 rounded-full blur-[100px]" 
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1/3 h-1/3 bg-accent-500/5 rounded-full blur-[100px]" 
         />
       </div>
 
